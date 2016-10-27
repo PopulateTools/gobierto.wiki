@@ -1,5 +1,3 @@
-# How to develop a new module in Gobierto
-
 Gobierto modules implement well defined and isolated features of the application. Examples of modules are:
 
 - Gobierto Budgets: municipalities budgets visualization

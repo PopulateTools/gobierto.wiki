@@ -22,13 +22,6 @@ default: &default
       namespace: GobiertoBudgets
 ```
 
-Example:
-
-```ruby
-# lib/modules/gobierto_budgets.rb
-module GobiertoBudgets; end
-```
-
 This namespace is applied to helpers, controllers, views, I18n keys, tests, and maybe other components such as the routes.
 
 It's also used in `app/` folder to encapsulate models, controllers and views files.
@@ -138,6 +131,16 @@ rails g migration gobierto_budgets_add_budget_line_description
 
 __TBD__
 
-## Admin management
+## Admin permissions
 
-If the new module implements a UI for administration, it should implement the necesary hooks to be automatically displayed in the administrator backend (**TODO**: define those hooks).
+In `app/models/admin/permission/` a subclass of `Admin::Permission` will be implemented, defining a scope, which will limit the access.
+
+Example:
+
+```ruby
+class Admin::Permission::GobiertoBudgets < Admin::Permission
+  default_scope -> do
+    where(namespace: "site_module", resource_name: "gobierto_budgets")
+  end
+end
+```

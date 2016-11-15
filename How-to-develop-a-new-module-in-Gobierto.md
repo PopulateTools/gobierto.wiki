@@ -7,9 +7,20 @@ Modules can be activated or disabled by the **metadministrator**, but their code
 
 This page describes the steps needed to create a new module and integrate it in the application.
 
-## Namespace
+## Module basic attributes
 
-Every module defines a namespace. So, first thing is to define a namespace and create a new module in `lib/modules/`.
+Every module has a name and defines a namespace. These attributes are defined in `config/application.yml`:
+
+```yml
+default: &default
+  site_modules:
+    -
+      name: Gobierto Development
+      namespace: GobiertoDevelopment
+    -
+      name: Gobierto Budgets
+      namespace: GobiertoBudgets
+```
 
 Example:
 

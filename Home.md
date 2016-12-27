@@ -1,3 +1,3 @@
-Welcome to the gobierto-dev wiki!
+Welcome to Gobierto wiki!
 
-[[How to develop a new module in Gobierto]]
+If you want to know more about Gobierto, check out the [README](https://github.com/PopulateTools/gobierto/blob/master/README.md).

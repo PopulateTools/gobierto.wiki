@@ -4,20 +4,41 @@ Lets do a quick analysis of the costs of implementing it. Lets add items in each
 
 (listing possibilities, not meaning we should implement everything. But to think about the cost of doing certain cases)
 
-- Site: translate About this site, Legal pages, Site name, Site description
-- People: translate person Bio, translate event content (probably not many people will use it)
-- Content blocks
-- Budgets: when we enable budget line description, entities might want to have it in N languages
-- Budgets: if a new category is imported
+- CMS Module: support localized pages, localize both title and content.
+- Site: name, entity name and html blocks
+- People module:
+  - People: name, position, bio, 
+  - Event: name, description
+  - Statement: name
+  - Blog: title, content
+- Content blocks: field names are already translated, we need to translate the content
+- Budgets module: 
+  - when we enable budget line description, entities might want to have it in N languages
+  - if a new category is imported
 - Consultations: title, description, budget lines
 - ...
 
 # Implementation
 
+- Each content that should be translated could be defined in any of the locales of the Site
+- There's always a fallback to the site default locale
+- Application should never raise an error if there's a missing translation
+
 ## Design
+
+We should try to define a homogeneous patten in the form controls to:
+- allow users to translate a field in multiple locales in a simple way (JS switch between locales, without having to submit the form each time)
+- allow users to know in which locales the content has been translated and which are pending
 
 ## Markup
 
 ## Code
 
-* https://github.com/globalize/globalize
+The best option is https://github.com/globalize/globalize. Globalize fits very smoothly in Rails models. 
+Content blocks might require more thinking, because they are not a common model, they serialize the content, and we might need a custom solution (for example: serialize the content for each locale)
+
+Briefly the process should be:
+
+1. Implement localization in admin forms
+2. Use localized attributes in the front
+2. Migrate all the current content to a locale (the default site locale)

@@ -48,3 +48,11 @@ Briefly the process should be:
 1. Implement localization in admin forms
 2. Use localized attributes in the front
 2. Migrate all the current content to a locale (the default site locale)
+
+# Issues
+
+- [Globalize GobiertoCms module](https://github.com/PopulateTools/gobierto/issues/545)
+- [Globalize Gobierto Site model attributes](https://github.com/PopulateTools/gobierto/issues/546)
+- [Globalize Gobierto Site HTML attributes](https://github.com/PopulateTools/gobierto/issues/547)
+- [Globalize GobiertoPeople module](https://github.com/PopulateTools/gobierto/issues/548)
+- (more issues coming soon!)

@@ -40,7 +40,10 @@ We should try to define a homogeneous patten in the form controls to:
 
 ## Code
 
-The best option is https://github.com/globalize/globalize. Globalize fits very smoothly in Rails models. 
+The most popular option is https://github.com/globalize/globalize. Globalize fits very smoothly in Rails models. 
+
+There's another option for PostgreSQL that uses JSONB columns: https://github.com/cfabianski/json_translate and implements an API inspired by Globalize.
+
 Content blocks might require more thinking, because they are not a common model, they serialize the content, and we might need a custom solution (for example: serialize the content for each locale)
 
 Briefly the process should be:

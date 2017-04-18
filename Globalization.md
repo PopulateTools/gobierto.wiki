@@ -57,6 +57,6 @@ Briefly the process should be:
 - ~~[UI changes in forms with globalized fields](https://github.com/PopulateTools/gobierto/issues/549)~~
 - ~~[Globalize GobiertoCms module](https://github.com/PopulateTools/gobierto/issues/545)~~
 - ~~[Globalize Gobierto Site model attributes](https://github.com/PopulateTools/gobierto/issues/546)~~
-- [Globalize Gobierto Site HTML attributes](https://github.com/PopulateTools/gobierto/issues/547)
+- ~~[Globalize Gobierto Site HTML attributes](https://github.com/PopulateTools/gobierto/issues/547)~~
 - ~~[Globalize GobiertoPeople module](https://github.com/PopulateTools/gobierto/issues/548)~~
 - (more issues coming soon!)

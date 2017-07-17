@@ -38,6 +38,7 @@ Note that loading all of the data can take a while:
 bin/rake gobierto_budgets:places:import
 
 # Load population
+bin/rake gobierto_budgets:population:import[2015,'db/data/population/2016.px'] &&
 bin/rake gobierto_budgets:population:import[2015,'db/data/population/2015.px'] &&
 bin/rake gobierto_budgets:population:import[2014,'db/data/population/2014.px'] &&
 bin/rake gobierto_budgets:population:import[2013,'db/data/population/2013.px'] &&
@@ -46,6 +47,7 @@ bin/rake gobierto_budgets:population:import[2011,'db/data/population/2011.px'] &
 bin/rake gobierto_budgets:population:import[2010,'db/data/population/2011.px']
 
 # Load debt info
+bin/rake gobierto_budgets:debt:import[2015,'db/data/debt/debt-2016.csv'] &&
 bin/rake gobierto_budgets:debt:import[2015,'db/data/debt/debt-2015.csv'] &&
 bin/rake gobierto_budgets:debt:import[2014,'db/data/debt/debt-2014.csv'] &&
 bin/rake gobierto_budgets:debt:import[2013,'db/data/debt/debt-2013.csv'] &&
@@ -56,6 +58,7 @@ bin/rake gobierto_budgets:debt:import[2010,'db/data/debt/debt-2010.csv']
 # Load budgets
 # Only run the following if you want to import all data available. 
 # Alternatively, see later how to import data for one site only
+bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','economic',2017] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','economic',2016] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','economic',2015] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','economic',2014] &&
@@ -63,6 +66,7 @@ bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3'
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','economic',2012] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','economic',2011] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','economic',2010] &&
+bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','functional',2017] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','functional',2016] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','functional',2015] &&
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','functional',2014] &&
@@ -72,6 +76,7 @@ bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3'
 bin/rake gobierto_budgets:budgets:import['budgets-planned','budgets-forecast-v3','functional',2010]
 
 # Load total aggregations
+bin/rake gobierto_budgets:total_budget:import['budgets-forecast-v3',2017] && 
 bin/rake gobierto_budgets:total_budget:import['budgets-forecast-v3',2016] && 
 bin/rake gobierto_budgets:total_budget:import['budgets-forecast-v3',2015] && 
 bin/rake gobierto_budgets:total_budget:import['budgets-forecast-v3',2014] &&
@@ -81,6 +86,7 @@ bin/rake gobierto_budgets:total_budget:import['budgets-forecast-v3',2011] &&
 bin/rake gobierto_budgets:total_budget:import['budgets-forecast-v3',2010]
 
 # Load executed budgets
+bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','economic',2016] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','economic',2015] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','economic',2015] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','economic',2014] &&
@@ -88,6 +94,7 @@ bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','economic',2012] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','economic',2011] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','economic',2010] &&
+bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','functional',2016] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','functional',2015] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','functional',2014] &&
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','functional',2013] &&
@@ -96,6 +103,7 @@ bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v
 bin/rake gobierto_budgets:budgets:import['budgets-executed','budgets-execution-v3','functional',2010]
 
 # Load total aggregations for executed budgets
+bin/rake gobierto_budgets:total_budget:import['budgets-execution-v3',2016] &&
 bin/rake gobierto_budgets:total_budget:import['budgets-execution-v3',2015] &&
 bin/rake gobierto_budgets:total_budget:import['budgets-execution-v3',2014] &&
 bin/rake gobierto_budgets:total_budget:import['budgets-execution-v3',2013] &&

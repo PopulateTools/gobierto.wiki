@@ -38,7 +38,7 @@ Note that loading all of the data can take a while:
 bin/rake gobierto_budgets:places:import
 
 # Load population
-bin/rake gobierto_budgets:population:import[2015,'db/data/population/2016.px'] &&
+bin/rake gobierto_budgets:population:import[2016,'db/data/population/2016.px'] &&
 bin/rake gobierto_budgets:population:import[2015,'db/data/population/2015.px'] &&
 bin/rake gobierto_budgets:population:import[2014,'db/data/population/2014.px'] &&
 bin/rake gobierto_budgets:population:import[2013,'db/data/population/2013.px'] &&
@@ -47,7 +47,7 @@ bin/rake gobierto_budgets:population:import[2011,'db/data/population/2011.px'] &
 bin/rake gobierto_budgets:population:import[2010,'db/data/population/2011.px']
 
 # Load debt info
-bin/rake gobierto_budgets:debt:import[2015,'db/data/debt/debt-2016.csv'] &&
+bin/rake gobierto_budgets:debt:import[2016,'db/data/debt/debt-2016.csv'] &&
 bin/rake gobierto_budgets:debt:import[2015,'db/data/debt/debt-2015.csv'] &&
 bin/rake gobierto_budgets:debt:import[2014,'db/data/debt/debt-2014.csv'] &&
 bin/rake gobierto_budgets:debt:import[2013,'db/data/debt/debt-2013.csv'] &&

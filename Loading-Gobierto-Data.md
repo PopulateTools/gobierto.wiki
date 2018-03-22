@@ -38,6 +38,7 @@ Note that loading all of the data can take a while:
 bin/rake gobierto_budgets:places:import
 
 # Load population
+bin/rake gobierto_budgets:population:import[2016,'db/data/population/2017.px'] &&
 bin/rake gobierto_budgets:population:import[2016,'db/data/population/2016.px'] &&
 bin/rake gobierto_budgets:population:import[2015,'db/data/population/2015.px'] &&
 bin/rake gobierto_budgets:population:import[2014,'db/data/population/2014.px'] &&

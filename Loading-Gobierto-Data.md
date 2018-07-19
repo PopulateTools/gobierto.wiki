@@ -18,11 +18,7 @@ This sounds hard but isn't. Just download the [gobierto-budgets-data repo](https
 The following commands will create the required schemas in Elastic Search so that the data can be imported:
 
 ```
-bin/rake gobierto_budgets:budgets:create
-bin/rake gobierto_budgets:total_budget:create
-bin/rake gobierto_budgets:places:create
-bin/rake gobierto_budgets:debt:create
-bin/rake gobierto_budgets:population:create
+bin/rake gobierto_budgets:elastic_search_schemas:manage:create
 ```
 
 ## Load Planned Budget data

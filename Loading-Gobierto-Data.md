@@ -44,7 +44,7 @@ bin/rake gobierto_budgets:population:import[2011,'db/data/population/2011.px'] &
 bin/rake gobierto_budgets:population:import[2010,'db/data/population/2011.px']
 
 # Load debt info
-bin/rake gobierto_budgets:debt:import[2016,'db/data/debt/debt-2017.csv'] &&
+bin/rake gobierto_budgets:debt:import[2017,'db/data/debt/debt-2017.csv'] &&
 bin/rake gobierto_budgets:debt:import[2016,'db/data/debt/debt-2016.csv'] &&
 bin/rake gobierto_budgets:debt:import[2015,'db/data/debt/debt-2015.csv'] &&
 bin/rake gobierto_budgets:debt:import[2014,'db/data/debt/debt-2014.csv'] &&

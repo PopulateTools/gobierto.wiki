@@ -18,7 +18,7 @@ This sounds hard but isn't. Just download the [gobierto-budgets-data repo](https
 The following commands will create the required schemas in Elastic Search so that the data can be imported:
 
 ```
-bin/rake gobierto_budgets:elastic_search_schemas:manage:create
+bin/rails gobierto_budgets:elastic_search_schemas:manage:create
 ```
 
 ## Load Planned Budget data
@@ -31,27 +31,27 @@ Note that loading all of the data can take a while:
 
 ```
 # Load places
-bin/rake gobierto_budgets:places:import
+bin/rails gobierto_budgets:places:import
 
 # Load population
-bin/rake gobierto_budgets:population:import[2017,'db/data/population/2017.px'] &&
-bin/rake gobierto_budgets:population:import[2016,'db/data/population/2016.px'] &&
-bin/rake gobierto_budgets:population:import[2015,'db/data/population/2015.px'] &&
-bin/rake gobierto_budgets:population:import[2014,'db/data/population/2014.px'] &&
-bin/rake gobierto_budgets:population:import[2013,'db/data/population/2013.px'] &&
-bin/rake gobierto_budgets:population:import[2012,'db/data/population/2012.px'] &&
-bin/rake gobierto_budgets:population:import[2011,'db/data/population/2011.px'] &&
-bin/rake gobierto_budgets:population:import[2010,'db/data/population/2011.px']
+bin/rails gobierto_budgets:population:import[2017,'db/data/population/2017.px'] &&
+bin/rails gobierto_budgets:population:import[2016,'db/data/population/2016.px'] &&
+bin/rails gobierto_budgets:population:import[2015,'db/data/population/2015.px'] &&
+bin/rails gobierto_budgets:population:import[2014,'db/data/population/2014.px'] &&
+bin/rails gobierto_budgets:population:import[2013,'db/data/population/2013.px'] &&
+bin/rails gobierto_budgets:population:import[2012,'db/data/population/2012.px'] &&
+bin/rails gobierto_budgets:population:import[2011,'db/data/population/2011.px'] &&
+bin/rails gobierto_budgets:population:import[2010,'db/data/population/2011.px']
 
 # Load debt info
-bin/rake gobierto_budgets:debt:import[2017,'db/data/debt/debt-2017.csv'] &&
-bin/rake gobierto_budgets:debt:import[2016,'db/data/debt/debt-2016.csv'] &&
-bin/rake gobierto_budgets:debt:import[2015,'db/data/debt/debt-2015.csv'] &&
-bin/rake gobierto_budgets:debt:import[2014,'db/data/debt/debt-2014.csv'] &&
-bin/rake gobierto_budgets:debt:import[2013,'db/data/debt/debt-2013.csv'] &&
-bin/rake gobierto_budgets:debt:import[2012,'db/data/debt/debt-2012.csv'] &&
-bin/rake gobierto_budgets:debt:import[2011,'db/data/debt/debt-2011.csv'] &&
-bin/rake gobierto_budgets:debt:import[2010,'db/data/debt/debt-2010.csv']
+bin/rails gobierto_budgets:debt:import[2017,'db/data/debt/debt-2017.csv'] &&
+bin/rails gobierto_budgets:debt:import[2016,'db/data/debt/debt-2016.csv'] &&
+bin/rails gobierto_budgets:debt:import[2015,'db/data/debt/debt-2015.csv'] &&
+bin/rails gobierto_budgets:debt:import[2014,'db/data/debt/debt-2014.csv'] &&
+bin/rails gobierto_budgets:debt:import[2013,'db/data/debt/debt-2013.csv'] &&
+bin/rails gobierto_budgets:debt:import[2012,'db/data/debt/debt-2012.csv'] &&
+bin/rails gobierto_budgets:debt:import[2011,'db/data/debt/debt-2011.csv'] &&
+bin/rails gobierto_budgets:debt:import[2010,'db/data/debt/debt-2010.csv']
 
 # Load budgets
 # Only run the following if you want to import all data available. 

@@ -34,24 +34,10 @@ Note that loading all of the data can take a while:
 bin/rails gobierto_budgets:places:import
 
 # Load population
-bin/rails gobierto_budgets:population:import[2017,'db/data/population/2017.px'] &&
-bin/rails gobierto_budgets:population:import[2016,'db/data/population/2016.px'] &&
-bin/rails gobierto_budgets:population:import[2015,'db/data/population/2015.px'] &&
-bin/rails gobierto_budgets:population:import[2014,'db/data/population/2014.px'] &&
-bin/rails gobierto_budgets:population:import[2013,'db/data/population/2013.px'] &&
-bin/rails gobierto_budgets:population:import[2012,'db/data/population/2012.px'] &&
-bin/rails gobierto_budgets:population:import[2011,'db/data/population/2011.px'] &&
-bin/rails gobierto_budgets:population:import[2010,'db/data/population/2011.px']
+bin/rails gobierto_data:data:load_population
 
 # Load debt info
-bin/rails gobierto_budgets:debt:import[2017,'db/data/debt/debt-2017.csv'] &&
-bin/rails gobierto_budgets:debt:import[2016,'db/data/debt/debt-2016.csv'] &&
-bin/rails gobierto_budgets:debt:import[2015,'db/data/debt/debt-2015.csv'] &&
-bin/rails gobierto_budgets:debt:import[2014,'db/data/debt/debt-2014.csv'] &&
-bin/rails gobierto_budgets:debt:import[2013,'db/data/debt/debt-2013.csv'] &&
-bin/rails gobierto_budgets:debt:import[2012,'db/data/debt/debt-2012.csv'] &&
-bin/rails gobierto_budgets:debt:import[2011,'db/data/debt/debt-2011.csv'] &&
-bin/rails gobierto_budgets:debt:import[2010,'db/data/debt/debt-2010.csv']
+bin/rails gobierto_data:data:load_debt
 
 # Load budgets
 # Only run the following if you want to import all data available. 

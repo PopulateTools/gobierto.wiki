@@ -1,7 +1,11 @@
-Welcome to Gobierto wiki!
+We use this wiki to take notes about things in development. 
 
-If you want to know more about Gobierto, check out the [README](https://github.com/PopulateTools/gobierto/blob/master/README.md).
+You can find more info in the [README](https://github.com/PopulateTools/gobierto) or take a look at the [documentation](https://gobierto.readme.io/docs).
 
-* ToDo: Roadmap
-* New features analysis
+## In development
+
+* [[Gobierto Data]]
+
+## Past analysis
+
  * [[Globalization]]

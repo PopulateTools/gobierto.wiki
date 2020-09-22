@@ -33,9 +33,9 @@ for index in ${indexes[*]}; do
 done
 
 elasticdump --output=http://localhost:9200/tbi-collections --input=dump/tbi-collections_data.json --type=data
-elasticdump --output=http://localhost:9200/budgets-execution-v3 --input=dump/budgets-execution-v3_data.json --type=data --searchBody="{\"query\":{\"term\":{\"inde_code\": \"41058\"}}}"
-elasticdump --output=http://localhost:9200/budgets-forecast-v3 --input=dump/budgets-forecast-v3_data.json --type=data --searchBody="{\"query\":{\"term\":{\"inde_code\": \"41058\"}}}"
-elasticdump --output=http://localhost:9200/budgets-forecast-updated-v1 --input=dump/budgets-forecast-updated-v1_data.json --type=data --searchBody="{\"query\":{\"term\":{\"inde_code\": \"41058\"}}}"
+elasticdump --output=http://localhost:9200/budgets-execution-v3 --input=dump/budgets-execution-v3_data.json --type=data
+elasticdump --output=http://localhost:9200/budgets-forecast-v3 --input=dump/budgets-forecast-v3_data.json --type=data
+elasticdump --output=http://localhost:9200/budgets-forecast-updated-v1 --input=dump/budgets-forecast-updated-v1_data.json
 elasticdump --output=http://localhost:9200/budget-categories --input=dump/budget-categories_data.json --type=data
 ```
 
